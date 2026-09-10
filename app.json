@@ -1,0 +1,39 @@
+{
+  "name": "ai-plagiarism-intelligence",
+  "description": "AI-Driven Plagiarism Intelligence for Assignments",
+  "version": "1.0.0",
+  "keywords": ["plagiarism", "AI", "IBM Granite", "watsonx", "RAG", "education"],
+  "scripts": {
+    "start": "streamlit run app.py",
+    "test": "pytest tests/ -v",
+    "install": "pip install -r requirements.txt"
+  },
+  "env": {
+    "IBM_WATSONX_API_KEY": {
+      "description": "IBM watsonx.ai API key",
+      "required": false
+    },
+    "IBM_WATSONX_PROJECT_ID": {
+      "description": "IBM watsonx.ai project ID",
+      "required": false
+    },
+    "IBM_WATSONX_URL": {
+      "description": "IBM watsonx.ai service URL",
+      "required": false,
+      "value": "https://us-south.ml.cloud.ibm.com"
+    },
+    "IBM_GRANITE_MODEL": {
+      "description": "IBM Granite model ID",
+      "required": false,
+      "value": "ibm/granite-13b-instruct-v2"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "standard"
+    }
+  },
+  "buildpacks": [],
+  "stack": "python-3.11"
+}
